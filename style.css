@@ -1,0 +1,115 @@
+/* Reset some default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #4d7fb1, #041c41);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Wrapper container */
+#wrapper {
+  background-color: #ffffff;
+  padding: 35px 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  width: 380px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#wrapper:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Heading */
+h1 {
+  color: #333333;
+  font-size: 26px;
+  margin-bottom: 15px;
+  letter-spacing: 0.5px;
+}
+
+/* Paragraph text */
+p {
+  color: #555555;
+  margin-bottom: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Label styling */
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #444444;
+  font-size: 14px;
+}
+
+/* Input field */
+.guessField {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 1px solid #cccccc;
+  outline: none;
+  margin-bottom: 15px;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.guessField:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 6px rgba(74, 144, 226, 0.3);
+}
+
+/* Submit button */
+.guessSubmit {
+  width: 100%;
+  background: #4a90e2;
+  color: white;
+  padding: 10px 12px;
+  font-size: 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.guessSubmit:hover {
+  background: #357ab8;
+  transform: translateY(-2px);
+}
+
+/* Results section */
+.resultParas {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #333333;
+  text-align: left;
+}
+
+.resultParas span {
+  font-weight: bold;
+  color: #4a90e2;
+}
+
+/* Low or High message */
+.lowOrHi {
+  margin-top: 10px;
+  font-weight: 600;
+  font-size: 15px;
+  text-align: center;
+  color: #e94e77;
+}
